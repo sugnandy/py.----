@@ -222,7 +222,7 @@ screen = pygame.display.set_mode(bg_size)
 try:
     sprites = load_doodle_sprites()
     use_sprites = True
-    print("成功載入 {len(sprites)} 個精靈圖片")
+    print(f"成功載入 {len(sprites)} 個精靈圖片")
 except Exception as e:
     print(f"載入精靈圖片失敗: {e}")
     print("將使用簡單的矩形圖形代替精靈圖片")
